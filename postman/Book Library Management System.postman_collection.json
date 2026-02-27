@@ -1,1 +1,444 @@
+{
+  "info": {
+    "name": "Book Library Management System",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080"
+    }
+  ],
+  "item": [
+    {
+      "name": "Create Book - Dune",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/books",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "books"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Dune\",\n  \"author\": \"Frank Herbert\",\n  \"publication\": \"Chilton Books\",\n  \"publicationYear\": 1965,\n  \"availableCopies\": 5,\n  \"genre\": \"SCIENCE_FICTION\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Create Book - 1984",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/books",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "books"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"1984\",\n  \"author\": \"George Orwell\",\n  \"publication\": \"Secker & Warburg\",\n  \"publicationYear\": 1949,\n  \"availableCopies\": 8,\n  \"genre\": \"FICTION\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Create Book - Foundation",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/books",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "books"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Foundation\",\n  \"author\": \"Isaac Asimov\",\n  \"publication\": \"Gnome Press\",\n  \"publicationYear\": 1951,\n  \"availableCopies\": 6,\n  \"genre\": \"SCIENCE_FICTION\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Create Book - The Hobbit",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/books",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "books"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"The Hobbit\",\n  \"author\": \"J.R.R. Tolkien\",\n  \"publication\": \"Allen & Unwin\",\n  \"publicationYear\": 1937,\n  \"availableCopies\": 10,\n  \"genre\": \"FANTASY\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Create Book - Harry Potter and the Sorcerer's Stone",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/books",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "books"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Harry Potter and the Sorcerer's Stone\",\n  \"author\": \"J.K. Rowling\",\n  \"publication\": \"Bloomsbury\",\n  \"publicationYear\": 1997,\n  \"availableCopies\": 12,\n  \"genre\": \"FANTASY\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Create Book - Sapiens",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/books",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "books"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Sapiens\",\n  \"author\": \"Yuval Noah Harari\",\n  \"publication\": \"Harper\",\n  \"publicationYear\": 2011,\n  \"availableCopies\": 7,\n  \"genre\": \"NON_FICTION\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Create Book - Educated",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/books",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "books"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Educated\",\n  \"author\": \"Tara Westover\",\n  \"publication\": \"Random House\",\n  \"publicationYear\": 2018,\n  \"availableCopies\": 4,\n  \"genre\": \"NON_FICTION\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Create Book - The Name of the Wind",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/books",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "books"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"The Name of the Wind\",\n  \"author\": \"Patrick Rothfuss\",\n  \"publication\": \"DAW Books\",\n  \"publicationYear\": 2007,\n  \"availableCopies\": 9,\n  \"genre\": \"FANTASY\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Create Book - To Kill a Mockingbird",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/books",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "books"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"To Kill a Mockingbird\",\n  \"author\": \"Harper Lee\",\n  \"publication\": \"J.B. Lippincott & Co.\",\n  \"publicationYear\": 1960,\n  \"availableCopies\": 11,\n  \"genre\": \"FICTION\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Create Book - The Martian",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/books",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "books"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"The Martian\",\n  \"author\": \"Andy Weir\",\n  \"publication\": \"Crown Publishing\",\n  \"publicationYear\": 2011,\n  \"availableCopies\": 6,\n  \"genre\": \"SCIENCE_FICTION\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Get All Books",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/api/books",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "books"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get Book By Id",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/api/books/1",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "books",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Update Book",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/books/1",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "books",
+            "1"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Dune (Updated)\",\n  \"author\": \"Frank Herbert\",\n  \"publication\": \"Chilton Books\",\n  \"publicationYear\": 1965,\n  \"availableCopies\": 7,\n  \"genre\": \"SCIENCE_FICTION\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Delete Book",
+      "request": {
+        "method": "DELETE",
+        "url": {
+          "raw": "{{baseUrl}}/api/books/1",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "books",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Find By Author",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/api/books/author/Frank%20Herbert",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "books",
+            "author",
+            "Frank%20Herbert"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Find By Genre",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/api/books/genre/SCIENCE_FICTION",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "books",
+            "genre",
+            "SCIENCE_FICTION"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Find By Publication",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/api/books/publication/Chilton%20Books",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "books",
+            "publication",
+            "Chilton%20Books"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Publication Summary",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/api/books/publication/Chilton%20Books/summary",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "books",
+            "publication",
+            "Chilton%20Books",
+            "summary"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Total By Genre",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/api/books/genre/FANTASY/total",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "books",
+            "genre",
+            "FANTASY",
+            "total"
+          ]
+        }
+      }
+    }
+  ]
+}
 

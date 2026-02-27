@@ -4,6 +4,8 @@ import com.example.library.module_13_assignment.dto.PublicationSummaryDTO;
 import com.example.library.module_13_assignment.entity.Book;
 import com.example.library.module_13_assignment.entity.Genre;
 import com.example.library.module_13_assignment.service.BookService;
+import jakarta.validation.Valid;
+import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
@@ -19,7 +21,7 @@ public class BookController {
     }
 
     @PostMapping
-    public Book addBook(@RequestBody Book book) {
+    public Book addBook(@Valid @RequestBody Book book) {
         return service.addBook(book);
     }
 
@@ -35,11 +37,12 @@ public class BookController {
 
     @PutMapping("/{id}")
     public Book updateBook(@PathVariable Long id,
-                           @RequestBody Book book) {
+                           @Valid @RequestBody Book book) {
         return service.updateBook(id, book);
     }
 
     @DeleteMapping("/{id}")
+    @ResponseStatus(HttpStatus.NO_CONTENT)
     public void deleteBook(@PathVariable Long id) {
         service.deleteBook(id);
     }

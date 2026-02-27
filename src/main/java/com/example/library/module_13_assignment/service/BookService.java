@@ -3,6 +3,7 @@ package com.example.library.module_13_assignment.service;
 import com.example.library.module_13_assignment.dto.PublicationSummaryDTO;
 import com.example.library.module_13_assignment.entity.Book;
 import com.example.library.module_13_assignment.entity.Genre;
+import com.example.library.module_13_assignment.exception.BookNotFoundException;
 import com.example.library.module_13_assignment.repository.BookRepository;
 import org.springframework.stereotype.Service;
 
@@ -26,7 +27,7 @@ public class BookService {
 
     public Book getBookById(Long id) {
         return repository.findById(id)
-                .orElseThrow(() -> new RuntimeException("Book not found"));
+                .orElseThrow(() -> new BookNotFoundException(id));
     }
 
     public Book updateBook(Long id, Book updatedBook) {
@@ -43,7 +44,8 @@ public class BookService {
     }
 
     public void deleteBook(Long id) {
-        repository.deleteById(id);
+        Book book = getBookById(id);
+        repository.delete(book);
     }
 
     public List<Book> findByAuthor(String author) {
